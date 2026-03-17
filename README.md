@@ -177,7 +177,7 @@ Local Storage is used to persist user search history.
 
 ## 👨‍💻 Author
 
-**Nishant Raghav**
+**Sneha Joshi**
 
 ---
 
